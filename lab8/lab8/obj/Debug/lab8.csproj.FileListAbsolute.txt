@@ -1,0 +1,10 @@
+E:\Projects\YP_DZ\lab8\lab8\bin\Debug\lab8.exe.config
+E:\Projects\YP_DZ\lab8\lab8\bin\Debug\lab8.exe
+E:\Projects\YP_DZ\lab8\lab8\bin\Debug\lab8.pdb
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.csproj.AssemblyReference.cache
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.Form1.resources
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.Properties.Resources.resources
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.csproj.GenerateResource.cache
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.csproj.CoreCompileInputs.cache
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.exe
+E:\Projects\YP_DZ\lab8\lab8\obj\Debug\lab8.pdb

@@ -1,0 +1,10 @@
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\bin\Debug\lab1_2.exe.config
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\bin\Debug\lab1_2.exe
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\bin\Debug\lab1_2.pdb
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1.2.csproj.AssemblyReference.cache
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1_2.Form1.resources
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1_2.Properties.Resources.resources
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1.2.csproj.GenerateResource.cache
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1.2.csproj.CoreCompileInputs.cache
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1_2.exe
+E:\Projects\YP_DZ\1lab\lab1.2\lab1.2\obj\Debug\lab1_2.pdb

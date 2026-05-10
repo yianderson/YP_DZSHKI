@@ -1,0 +1,10 @@
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\9lab.csproj.AssemblyReference.cache
+E:\Projects\YP_DZ\9lab\9lab\bin\Debug\lab9.exe.config
+E:\Projects\YP_DZ\9lab\9lab\bin\Debug\lab9.exe
+E:\Projects\YP_DZ\9lab\9lab\bin\Debug\lab9.pdb
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\lab9.Form1.resources
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\lab9.Properties.Resources.resources
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\9lab.csproj.GenerateResource.cache
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\9lab.csproj.CoreCompileInputs.cache
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\lab9.exe
+E:\Projects\YP_DZ\9lab\9lab\obj\Debug\lab9.pdb
